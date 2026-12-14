@@ -18,8 +18,8 @@
     <title>KeyboardPractice | Español</title>
     <script src="./theme-preboot.js"></script>
     <link rel="stylesheet" href="./critical.css" />
-    <script type="module" crossorigin src="./app.b1jBgWAT.js"></script>
-    <link rel="stylesheet" crossorigin href="./app.Hj31HqK5.css">
+    <script type="module" crossorigin src="./app.gWGStNl5.js"></script>
+    <link rel="stylesheet" crossorigin href="./app.DoHtp_kk.css">
   </head>
 <body class="min-h-screen bg-canvas text-label transition-colors">
     <!-- Touch devices in portrait see only this screen (ADR-028, landscape-first); critical.css shows it. -->
@@ -46,19 +46,19 @@
       <section class="welcome-card" aria-label="Bienvenida a KeyboardPractice">
         <div class="welcome-copy">
           <p class="welcome-eyebrow">KeyboardPractice <span class="app-version" data-app-version></span></p>
-          <h1 id="welcome-title" class="welcome-title">Entrena mecanografia en tu Kinesis Advantage 360.</h1>
-          <p id="welcome-description" class="welcome-description">Practica el teclado en español con una experiencia local, progresiva y preparada para funcionar sin conexion.</p>
+          <h1 id="welcome-title" class="welcome-title">Entrena mecanografía en tu Kinesis Advantage 360.</h1>
+          <p id="welcome-description" class="welcome-description">Practica el teclado en español con una experiencia local, progresiva y preparada para funcionar sin conexión.</p>
 
           <ul class="welcome-feature-list" aria-label="Resumen de beneficios">
             <li><span aria-hidden="true">✓</span><span>Tu progreso permanece cifrado en este navegador.</span></li>
             <li><span aria-hidden="true">✓</span><span>Los ejercicios se adaptan a tu avance sin depender de servicios externos.</span></li>
-            <li><span aria-hidden="true">✓</span><span>La practica continua disponible aun cuando no tengas conexion.</span></li>
+            <li><span aria-hidden="true">✓</span><span>La práctica continúa disponible aun cuando no tengas conexión.</span></li>
           </ul>
 
           <p id="welcome-security-note" class="welcome-security-note">Al iniciar, continuaremos con la frase de seguridad local para configurar o desbloquear tus datos. Esta pantalla no omite ese paso.</p>
           <button id="welcome-start-button" class="welcome-start-button" type="button" aria-describedby="welcome-security-note" aria-keyshortcuts="Enter"><span>Iniciar</span><span class="shortcut-hint" aria-hidden="true">Enter</span></button>
           <button id="welcome-restore-button" class="welcome-restore-button" type="button" aria-keyshortcuts="Alt+R" hidden><span>Restaurar un respaldo</span><span class="shortcut-hint" aria-hidden="true">Alt+R</span></button>
-          <p id="welcome-status" class="sr-only" role="status" aria-live="polite">Pantalla de bienvenida lista. El boton Iniciar abre el flujo protegido de KeyboardPractice.</p>
+          <p id="welcome-status" class="sr-only" role="status" aria-live="polite">Pantalla de bienvenida lista. El botón Iniciar abre el flujo protegido de KeyboardPractice.</p>
         </div>
       </section>
     </div>
@@ -67,7 +67,7 @@
       <section class="app-loader-card" aria-label="Estado de carga inicial">
         <p class="app-loader-brand">KeyboardPractice</p>
         <h2 id="app-loader-title" class="app-loader-title">Cargando KeyboardPractice…</h2>
-        <p id="app-loader-status" class="app-loader-status" role="status" aria-live="polite">Preparando la experiencia de practica.</p>
+        <p id="app-loader-status" class="app-loader-status" role="status" aria-live="polite">Preparando la experiencia de práctica.</p>
         <div class="app-loader-progress-shell">
           <div
             id="app-loader-progress"
@@ -85,7 +85,7 @@
             <span id="app-loader-percent">5%</span>
           </div>
         </div>
-        <p class="app-loader-hint">Tus datos permanecen en este navegador y la aplicacion funciona sin conexion.</p>
+        <p class="app-loader-hint">Tus datos permanecen en este navegador y la aplicación funciona sin conexión.</p>
       </section>
     </div>
 
@@ -116,29 +116,26 @@
           <section id="practice-panel" class="practice-panel app-panel" aria-labelledby="active-lesson-title" data-app-section="practice">
           <div class="practice-panel-header">
             <div class="practice-title-block">
-              <div class="practice-status-row">
-                <p id="lesson-state" class="practice-panel-eyebrow">Tu reto actual</p>
-              </div>
               <h2 id="active-lesson-title" class="practice-panel-title">Cargando</h2>
               <p id="active-lesson-objective" class="practice-panel-summary"></p>
             </div>
-            <div class="practice-metric-grid" aria-label="Metricas de practica en vivo">
+            <div class="practice-metric-grid" aria-label="Métricas de práctica en vivo">
               <div class="metric-card metric-live-secondary"><p id="metric-wpm" class="metric-value">0</p><p class="metric-label">PPM</p></div>
-              <div class="metric-card"><p id="metric-accuracy" class="metric-value">100%</p><p class="metric-label">Precision</p></div>
+              <div class="metric-card"><p id="metric-accuracy" class="metric-value">100%</p><p class="metric-label">Precisión</p></div>
               <div class="metric-card metric-live-secondary"><p id="metric-errors" class="metric-value">0</p><p class="metric-label">Errores</p></div>
               <div class="metric-card metric-live-secondary" aria-label="Racha actual de caracteres correctos"><p id="metric-streak" class="metric-value">0</p><p class="metric-label">Racha</p></div>
               <div class="metric-card metric-live-secondary"><p id="metric-time" class="metric-value">00:00</p><p class="metric-label">Tiempo</p></div>
             </div>
           </div>
 
-          <div id="main-practice-dashboard" class="main-practice-dashboard" aria-label="Tablero principal de practica">
+          <div id="main-practice-dashboard" class="main-practice-dashboard" aria-label="Tablero principal de práctica">
             <article class="practice-summary-card" aria-labelledby="summary-lesson-title">
               <div>
-                <p id="summary-status" class="summary-eyebrow">Sesion en curso</p>
+                <p id="summary-status" class="summary-eyebrow">Sesión en curso</p>
                 <h3 id="summary-lesson-title" class="summary-title">Preparando tu entrenamiento</h3>
-                <p id="summary-objective" class="summary-objective">Ajustando la siguiente practica a tu progreso.</p>
+                <p id="summary-objective" class="summary-objective">Ajustando la siguiente práctica a tu progreso.</p>
               </div>
-              <div class="summary-meta-grid" aria-label="Resumen de la practica activa">
+              <div class="summary-meta-grid" aria-label="Resumen de la práctica activa">
                 <div><span class="summary-meta-label">Teclas foco</span><div id="summary-keys" class="summary-focus-keyboard" aria-label="Teclado virtual con teclas foco activas"></div></div>
                 <div class="summary-progress-block">
                   <p id="summary-progress" class="summary-progress-value">0%</p>
@@ -149,7 +146,7 @@
 
             <article class="action-card side-card">
               <h3 class="card-heading">Acciones</h3>
-              <div class="primary-action-stack" aria-label="Controles de practica con atajos de teclado">
+              <div class="primary-action-stack" aria-label="Controles de práctica con atajos de teclado">
                 <button id="start-button" class="control-button control-button-primary" type="button" aria-label="Iniciar práctica, atajo Ctrl+Enter" data-tooltip="Iniciar práctica" title="Iniciar práctica · Ctrl+Enter"><span id="primary-action-icon" class="control-icon" aria-hidden="true">▶</span><span id="primary-action-label" class="control-action-label">Iniciar</span><span id="primary-action-shortcut" class="control-shortcut">Ctrl+Enter</span></button>
                 <button id="finish-button" class="hidden" type="button" aria-hidden="true" disabled></button>
                 <button id="reset-button" class="hidden" type="button" aria-hidden="true" disabled></button>
@@ -182,12 +179,12 @@
                 <div class="lesson-line-progress-stage">
                   <div class="lesson-line-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Progreso del ejercicio">
                     <span id="line-progress-fill" class="lesson-line-progress-fill"></span>
-                    <span id="metric-progress" class="lesson-line-progress-label">Linea 1/1 - 0% completo</span>
+                    <span id="metric-progress" class="lesson-line-progress-label">Línea 1/1 - 0% completo</span>
                   </div>
                   <div id="line-combo-feedback" class="line-combo-feedback" role="status" aria-live="polite" aria-atomic="true" hidden></div>
                 </div>
-                <p id="exercise-target-instructions" class="sr-only">Area de practica. Pulsa Iniciar (Ctrl+Enter) y escribe el texto mostrado. Enter confirma lineas no finales; Tab sale del area.</p>
-                <div id="exercise-target" class="target-text" role="region" tabindex="0" aria-label="Texto objetivo de practica. Escribe las teclas indicadas." aria-describedby="exercise-target-instructions feedback metric-progress"></div>
+                <p id="exercise-target-instructions" class="sr-only">Área de práctica. Pulsa Iniciar (Ctrl+Enter) y escribe el texto mostrado. Enter confirma líneas no finales; Tab sale del área.</p>
+                <div id="exercise-target" class="target-text" role="region" tabindex="0" aria-label="Texto objetivo de práctica. Escribe las teclas indicadas." aria-describedby="exercise-target-instructions feedback metric-progress"></div>
               </div>
 
               <div id="keyboard-slot" class="practice-keyboard-row">
@@ -319,10 +316,7 @@
         <section id="stats-panel" class="stats-panel app-panel" aria-labelledby="stats-title" data-app-section="progress" hidden>
           <div class="stats-panel-header section-panel-header">
             <div>
-              <div class="section-status-row">
-                <p class="stats-panel-eyebrow section-panel-eyebrow">Progreso</p>
-              </div>
-              <h2 id="stats-title" class="stats-panel-title section-panel-title">Tu progreso</h2>
+              <h2 id="stats-title" class="sr-only">Tu progreso</h2>
               <p id="stats-summary" class="stats-panel-summary section-panel-summary">Sin sesiones registradas.</p>
             </div>
             <div id="progress-tabs" class="progress-tabs" role="tablist" aria-label="Vistas del progreso">
@@ -356,7 +350,7 @@
 
           <div id="progress-stats" class="progress-tabpanel" role="tabpanel" aria-labelledby="progress-tab-stats" hidden>
             <div id="stats-content" class="stats-content">
-              <div id="stats-kpi-grid" class="stats-kpi-grid" role="list" aria-label="Indicadores generales de practica"></div>
+              <div id="stats-kpi-grid" class="stats-kpi-grid" role="list" aria-label="Indicadores generales de práctica"></div>
 
               <div class="stats-detail-grid">
                 <article class="stats-section-card" aria-labelledby="stats-errors-title">
@@ -365,7 +359,7 @@
                 </article>
 
                 <article class="stats-section-card" aria-labelledby="stats-history-title">
-                  <h3 id="stats-history-title" class="stats-section-title">Ultimas sesiones</h3>
+                  <h3 id="stats-history-title" class="stats-section-title">Últimas sesiones</h3>
                   <div id="stats-history-list" class="stats-list" role="list" aria-labelledby="stats-history-title" tabindex="0"></div>
                 </article>
               </div>
@@ -384,45 +378,45 @@
             <div class="progress-course-header">
               <div>
                 <h3 id="course-title" class="stats-section-title">Cargando curso</h3>
-                <p id="course-summary" class="section-panel-summary">Ruta, criterios y estado de practica.</p>
+                <p id="course-summary" class="section-panel-summary">Ruta, criterios y estado de práctica.</p>
               </div>
               <p class="course-progress-pill"><span id="course-progress">0%</span> <span>de avance</span></p>
             </div>
 
             <!-- Landscape master-detail (ADR-028): lessons left, current lesson detail right; each pane scrolls. -->
             <div class="practice-route-body">
-              <section class="route-card route-lessons-pane" aria-label="Selector de practicas del curso">
-                <div id="lesson-list" aria-label="Selector de practicas del curso"></div>
+              <section class="route-card route-lessons-pane" aria-label="Selector de prácticas del curso">
+                <div id="lesson-list" aria-label="Selector de prácticas del curso"></div>
               </section>
 
-              <div class="route-detail-pane" role="region" aria-label="Detalle de la leccion actual" tabindex="0">
+              <div class="route-detail-pane" role="region" aria-label="Detalle de la lección actual" tabindex="0">
                 <section class="route-card">
-                  <h3 class="card-heading">Evaluacion</h3>
+                  <h3 class="card-heading">Evaluación</h3>
                   <div id="criteria-list" class="criteria-list"></div>
                 </section>
 
                 <section class="route-card">
-                  <h3 class="card-heading">Ultimo resultado</h3>
-                  <p id="last-session" class="card-body">Tu primer resultado aparecera aqui.</p>
+                  <h3 class="card-heading">Último resultado</h3>
+                  <p id="last-session" class="card-body">Tu primer resultado aparecerá aquí.</p>
                 </section>
 
                 <section class="route-card">
-                  <h3 class="card-heading">Como desbloqueas el avance</h3>
+                  <h3 class="card-heading">Cómo desbloqueas el avance</h3>
                   <ul class="route-rules">
-                    <li><span class="route-rule-value">95%</span><span>precision minima.</span></li>
-                    <li><span class="route-rule-value">Tiempo</span><span>completar dentro del tiempo maximo objetivo de la practica.</span></li>
-                    <li><span class="route-rule-value">5%</span><span>errores maximos permitidos.</span></li>
-                    <li><span class="route-rule-value">PPM</span><span>segun dificultad de la leccion.</span></li>
+                    <li><span class="route-rule-value">95%</span><span>precisión mínima.</span></li>
+                    <li><span class="route-rule-value">Tiempo</span><span>completar dentro del tiempo máximo objetivo de la práctica.</span></li>
+                    <li><span class="route-rule-value">5%</span><span>errores máximos permitidos.</span></li>
+                    <li><span class="route-rule-value">PPM</span><span>según dificultad de la lección.</span></li>
                   </ul>
                 </section>
 
                 <section class="route-card">
-                  <h3 class="card-heading">Como funciona</h3>
+                  <h3 class="card-heading">Cómo funciona</h3>
                   <ol class="route-howto">
-                    <li><strong>Iniciar:</strong> enfoca el area de practica, reinicia el temporizador y bloquea cambios de leccion.</li>
-                    <li><strong>Detener:</strong> guarda metricas, evalua precision, PPM, errores y tiempo maximo objetivo.</li>
-                    <li><strong>Repetir:</strong> borra el intento actual o prepara una nueva repeticion sin cambiar el progreso aprobado.</li>
-                    <li><strong>Siguiente:</strong> aparece habilitado solo cuando la proxima leccion fue desbloqueada.</li>
+                    <li><strong>Iniciar:</strong> enfoca el área de práctica, reinicia el temporizador y bloquea cambios de lección.</li>
+                    <li><strong>Detener:</strong> guarda métricas, evalúa precisión, PPM, errores y tiempo máximo objetivo.</li>
+                    <li><strong>Repetir:</strong> borra el intento actual o prepara una nueva repetición sin cambiar el progreso aprobado.</li>
+                    <li><strong>Siguiente:</strong> aparece habilitado solo cuando la próxima lección fue desbloqueada.</li>
                     <li><strong>Atajos:</strong> Ctrl+Enter (⌘+Enter en macOS) para iniciar o repetir, Esc para detener, Alt+F para el reto anterior, Alt+H (⌘+H en macOS) para el siguiente y Enter para cerrar los mensajes de resultado.</li>
                   </ol>
                 </section>
@@ -433,6 +427,6 @@
       </main>
       </div>
     </div>
-
+
   </body>
 </html>
