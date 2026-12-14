@@ -86,6 +86,18 @@ El curso se genera dinámicamente desde la disposición de teclado activa. No es
    - **Inicial:** Curso físico de pares de dedos en el KA360, introduciendo filas y columnas de forma incremental.
    - **Básico a Élite:** Pistas de prosa española con vocabulario centrado en mecanografía (técnica, ritmo, puntuación, control, fluidez) con un máximo de 5 palabras por línea.
 
+### Curso guiado con palabras reales (`Práctica`)
+
+La sección **Práctica** enseña las teclas escribiendo palabras reales en español y se detiene a trabajar las letras que fallas:
+
+1. **Prueba inicial (opcional):** califica cada letra y marca los pasos que ya dominas. `Empezar desde cero` la omite y `Repetir prueba` la ofrece de nuevo.
+2. **23 pasos:** cada uno agrega de una a tres letras, desde la fila base hasta las filas superior e inferior, acentos, mayúsculas y signos. Solo usa palabras con letras ya enseñadas.
+3. **Pausa con refuerzo:** si una letra falla tres veces, la práctica se detiene al terminar la línea y genera una lección corta para esa letra. También la genera al final de la práctica si alguna letra quedó débil.
+4. **Repetición:** después del refuerzo vuelve el mismo paso con palabras nuevas. El paso siguiente se abre cuando ya no hay letras débiles y la precisión es de al menos 92 %, sin velocidad mínima.
+5. **Práctica continua:** el último paso usa todas las palabras, con más de las letras que más fallas.
+
+El progreso de `Práctica` es independiente del curso adaptativo de `Aprendizaje`.
+
 ### Práctica de mecanografía
 
 - **Texto objetivo** con resaltado caracter por caracter en tiempo real: color verde para aciertos, rojo para errores.
@@ -97,7 +109,7 @@ El curso se genera dinámicamente desde la disposición de teclado activa. No es
 
 ### Evaluación automática
 
-Al finalizar cada intento, se evalúan todos estos criterios. La lección se aprueba **solo si se cumplen todos**:
+En `Aprendizaje`, al finalizar cada intento, se evalúan todos estos criterios. La lección se aprueba **solo si se cumplen todos**:
 
 | Criterio | Valor típico |
 | -------- | ------------ |
@@ -133,7 +145,7 @@ Al completar una práctica con errores, un dashboard modal muestra un análisis 
 
 ### Pausa inteligente (Smart Stop)
 
-Si se supera el umbral de errores o el tiempo máximo antes de completar el texto, la práctica se detiene automáticamente para evitar el sobreentrenamiento incorrecto. Puedes revisar el análisis de errores y cerrar para continuar.
+En `Aprendizaje`, si se supera el umbral de errores o el tiempo máximo antes de completar el texto, la práctica se detiene automáticamente para evitar el sobreentrenamiento incorrecto. Puedes revisar el análisis de errores y cerrar para continuar.
 
 ### Sonidos mecánicos Cherry MX
 
@@ -160,13 +172,13 @@ La aplicación usa mensajes breves y no punitivos para guiar tu práctica:
 
 ## Navegación y paneles
 
-La interfaz se organiza en cuatro secciones principales, accesibles desde la barra lateral (se abre por defecto al iniciar):
+La interfaz se organiza en cuatro secciones principales, accesibles desde la barra lateral o, en pantallas de menos de 1024 px, desde la barra inferior:
 
 | Sección | Descripción |
 | ------- | ----------- |
-| **Práctica** | Panel principal de entrenamiento. Muestra el texto objetivo, campo de escritura, teclado visual, métricas en vivo, selector de lección y panel de criterios. |
-| **Curso** | Ruta de aprendizaje completa con listado de lecciones, estado de desbloqueo (bloqueada/disponible/completada/dominada), criterios de evaluación, instrucciones de uso y barra de progreso general. |
-| **Estadísticas** | Panel de progreso acumulado: KPI generales (PPM promedio, precisión promedio, tiempo total de práctica), patrones de error frecuentes, historial de sesiones recientes (máximo 100) y mapa de lecciones completadas. |
+| **Aprendizaje** | Curso adaptativo con lecciones y evaluaciones. Muestra el texto objetivo, campo de escritura, teclado visual, métricas en vivo, selector de lección y panel de criterios. |
+| **Práctica** | Curso guiado con palabras reales que refuerza las letras con errores. |
+| **Progreso** | Tres pestañas: **Teclas** (dominio de cada tecla), **Estadísticas** y **Curso** (ruta de lecciones y su estado). Las estadísticas incluyen KPI generales (PPM promedio, precisión promedio, tiempo total de práctica), patrones de error frecuentes, historial de sesiones recientes (máximo 100) y mapa de lecciones completadas. |
 | **Configuración** | Ajustes de tema, administración de disposiciones de teclado, perfiles de sonido, exportación e importación de respaldos cifrados, registro de auditoría y zona de peligro para borrado selectivo de datos. |
 
 ---
@@ -294,12 +306,13 @@ Operaciones destructivas con confirmación explícita:
 
 1. **Bienvenida** → Explora la interfaz y familiarízate con los cuatro paneles.
 2. **Diagnóstico inicial** → La aplicación te guiará para escribir texto diagnóstico. Solo relájate y escribe como lo harías normalmente.
-3. **Revisa tu clasificación** → Ve al panel **Curso** para ver tu nivel asignado y las lecciones disponibles.
-4. **Práctica** → Selecciona una lección, presiona `Enter` o haz clic en *"Empezar entrenamiento"* y escribe el texto mostrado.
+3. **Revisa tu clasificación** → Ve a **Progreso** → **Curso** para ver tu nivel asignado y las lecciones disponibles.
+4. **Aprendizaje** → Selecciona una lección, presiona `Ctrl+Enter` o haz clic en `Iniciar` y escribe el texto mostrado.
 5. **Evaluación** → Al completar el texto, revisa los criterios de aprobación y el análisis de errores si los hubo.
 6. **Repite o avanza** → Si aprobaste, pasa a la siguiente lección. Si no, repite para consolidar.
-7. **Estadísticas** → Monitorea tu progreso general, patrones de error, tiempo acumulado y racha de práctica.
-8. **Ajusta configuración** → Explora los perfiles de sonido, temas, y otras preferencias en Configuración.
+7. **Práctica** → Sigue el curso guiado para reforzar con palabras reales las letras que fallas.
+8. **Progreso** → Monitorea tu progreso general, patrones de error, tiempo acumulado y racha de práctica.
+9. **Ajusta configuración** → Explora los perfiles de sonido, temas, y otras preferencias en Configuración.
 
 ---
 
@@ -307,12 +320,12 @@ Operaciones destructivas con confirmación explícita:
 
 | Atajo | Acción |
 | ----- | ------ |
-| `Enter` | Empezar entrenamiento / Confirmar acción |
+| `Ctrl+Enter` (`⌘+Enter` en macOS) | Iniciar o repetir la práctica |
+| `Enter` | Confirmar la línea o la acción de un diálogo |
 | `Esc` | Finalizar intento / Cerrar modal / Cancelar |
 | `Alt+F` | Lección anterior (Retroceder) |
-| `Alt+J` | Lección siguiente (Avanzar) |
-| `Espacio` | Siguiente reto (cuando está habilitado) |
-| `Ctrl+Shift+D` | Alternar consola de depuración (solo builds de desarrollo) |
+| `Alt+H` | Lección siguiente (Avanzar) |
+| `Ctrl+Shift+D` | Alternar consola de depuración (solo en versiones con consola de depuración) |
 
 ---
 
