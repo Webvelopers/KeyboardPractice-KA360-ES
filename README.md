@@ -165,7 +165,7 @@ La aplicación usa mensajes breves y no punitivos para guiar tu práctica:
 
 ## Navegación y paneles
 
-La interfaz se organiza en cuatro secciones principales, accesibles desde la barra lateral o, en pantallas de menos de 1024 px, desde la barra inferior:
+La interfaz se organiza en cuatro secciones principales, accesibles desde la barra lateral o, en pantallas de menos de 1024 px, desde la barra inferior. Ahí está también el botón con tu nombre (`Perfil` y `Cerrar sesión`):
 
 | Sección | Descripción |
 | ------- | ----------- |
