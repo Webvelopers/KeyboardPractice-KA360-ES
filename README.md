@@ -101,7 +101,7 @@ El progreso de `Práctica` es independiente del curso adaptativo de `Aprendizaje
 ### Práctica de mecanografía
 
 - **Texto objetivo** con resaltado caracter por caracter en tiempo real: color verde para aciertos, rojo para errores.
-- **Métricas en vivo:** PPM (palabras por minuto), precisión (%), errores y avance de la línea. El tiempo y la mejor racha aparecen en el resultado.
+- **Métricas en vivo:** PPM (palabras por minuto), precisión (%), errores y avance de la línea. El tiempo, la mejor racha y la diferencia con tu intento anterior aparecen en el resultado.
 - **Finalización correcta:** El intento termina cuando se cubre la longitud completa del texto objetivo, incluso si hay errores registrados.
 - **5 repeticiones** del texto objetivo por lección para reforzar la memoria muscular.
 - **Selector de lección activa** bloqueado solo mientras hay una sesión en curso.
@@ -171,8 +171,8 @@ La interfaz se organiza en cuatro secciones principales, accesibles desde la bar
 | ------- | ----------- |
 | **Aprendizaje** | Curso adaptativo con lecciones y evaluaciones. Muestra qué vas a escribir, las teclas de la lección, la meta y tu último intento. `Todas las lecciones` abre la lista completa. |
 | **Práctica** | Curso guiado con palabras reales que refuerza las letras con errores. |
-| **Progreso** | Tres pestañas: **Resumen** (qué continuar, minutos por día, tendencia de precisión y PPM, teclas por reforzar y últimas sesiones), **Teclas** (dominio de cada tecla; toca una para ver sus datos) y **Recorrido** (todas las lecciones de `Aprendizaje` o `Práctica`, por etapas). |
-| **Configuración** | Cinco grupos: **General** (instalar la app, versión y actualizaciones), **Práctica** (ayuda visual, líneas visibles y sonido), **Apariencia** (tema y tamaño del texto), **Teclado** (distribuciones y edición de teclas) y **Privacidad y datos** (bloqueo, frase, respaldo, registro de actividad y borrado). |
+| **Progreso** | Tres pestañas: **Resumen** (qué continuar, minutos por día, meta de hoy, tendencia de precisión y PPM, teclas por reforzar y últimas sesiones), **Teclas** (dominio de cada tecla; toca una para ver sus datos) y **Recorrido** (todas las lecciones de `Aprendizaje` o `Práctica`, por etapas). |
+| **Configuración** | Cinco grupos: **General** (instalar la app, versión y actualizaciones), **Práctica** (meta diaria, ayuda visual, líneas visibles y sonido), **Apariencia** (tema y tamaño del texto), **Teclado** (distribuciones y edición de teclas) y **Privacidad y datos** (bloqueo, frase, respaldo, registro de actividad y borrado). |
 
 ---
 
@@ -234,6 +234,7 @@ No se cargan recursos externos, scripts de terceros, fuentes CDN ni servicios de
 
 ### Práctica
 
+- **Meta diaria:** de 5 a 60 minutos; lo que llevas hoy se ve en **Progreso**
 - **Ayuda visual:** muestra el teclado con la siguiente tecla mientras escribes
 - **Líneas visibles:** de 1 a 5, incluida la que escribes
 - **Sonido:** activación, volumen y prueba de cada señal
