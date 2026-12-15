@@ -148,15 +148,9 @@ En `Aprendizaje`, si se supera el umbral de errores o el tiempo máximo antes de
 
 ### Sonidos mecánicos Cherry MX
 
-La aplicación sintetiza sonidos de teclado mecánico mediante la Web Audio API — sin archivos de audio externos. Puedes elegir entre tres perfiles:
+La aplicación sintetiza sonidos de teclado mecánico mediante la Web Audio API — sin archivos de audio externos. Hay señales distintas para la tecla correcta, la incorrecta y las líneas sin errores.
 
-| Perfil | Característica |
-| ------ | -------------- |
-| **Azul (Blue)** | Sonido clicky clásico, fuerte y nítido, ideal para retroalimentación auditiva durante el aprendizaje. |
-| **Café (Brown)** | Sonido táctil suave, punto medio entre silencio y respuesta audible. |
-| **Rojo (Red)** | Sonido lineal silencioso, mínima distracción auditiva. |
-
-Los sonidos se pueden activar/desactivar y el perfil se puede cambiar desde el panel de Configuración > Teclado. Cada sonido se compone de tres capas sintetizadas: clic (onda triangular), impacto (onda senoidal) y textura (ruido de banda).
+En Configuración > Práctica puedes activarlos, ajustar el volumen y probar cada señal. Cada sonido se compone de tres capas sintetizadas: clic (onda triangular), impacto (onda senoidal) y textura (ruido de banda).
 
 ### Retroalimentación constructiva
 
@@ -178,7 +172,7 @@ La interfaz se organiza en cuatro secciones principales, accesibles desde la bar
 | **Aprendizaje** | Curso adaptativo con lecciones y evaluaciones. Muestra qué vas a escribir, las teclas de la lección, la meta y tu último intento. `Todas las lecciones` abre la lista completa. |
 | **Práctica** | Curso guiado con palabras reales que refuerza las letras con errores. |
 | **Progreso** | Tres pestañas: **Teclas** (dominio de cada tecla), **Estadísticas** y **Curso** (ruta de lecciones y su estado). Las estadísticas incluyen KPI generales (PPM promedio, precisión promedio, tiempo total de práctica), patrones de error frecuentes, historial de sesiones recientes (máximo 100) y mapa de lecciones completadas. |
-| **Configuración** | Ajustes de tema, administración de disposiciones de teclado, perfiles de sonido, exportación e importación de respaldos cifrados, registro de auditoría y zona de peligro para borrado selectivo de datos. |
+| **Configuración** | Cuatro grupos: **Práctica** (ayuda visual, líneas visibles y sonido), **Apariencia** (tema y tamaño del texto), **Teclado** (distribuciones y edición de teclas) y **Privacidad y datos** (bloqueo, frase, respaldo, registro de actividad y borrado). |
 
 ---
 
@@ -196,11 +190,11 @@ Todos los datos de la aplicación se almacenan cifrados en `LocalStorage` usando
 
 ### Respaldo cifrado
 
-Puedes exportar e importar respaldos completos o parciales desde el panel de Configuración:
+Puedes exportar e importar respaldos completos o parciales desde Configuración > Privacidad y datos:
 
 - **Cifrado AES-GCM** con firma de integridad SHA-256.
 - **Importación atómica:** Si algo falla durante la importación, tus datos actuales se conservan intactos.
-- **Cobertura selectiva:** Puedes elegir qué categorías incluir: progreso, evaluaciones adaptativas, estadísticas, historial, preferencias, disposiciones de teclado y registro de auditoría.
+- **Cobertura selectiva:** Puedes elegir qué categorías incluir: progreso, evaluaciones adaptativas, estadísticas, historial, preferencias, disposiciones de teclado y registro de actividad.
 
 ### Política de frases de contraseña
 
@@ -233,7 +227,13 @@ No se cargan recursos externos, scripts de terceros, fuentes CDN ni servicios de
 
 ## Panel de Configuración detallado
 
-### Tema
+### Práctica
+
+- **Ayuda visual:** muestra el teclado con la siguiente tecla mientras escribes
+- **Líneas visibles:** de 1 a 5, incluida la que escribes
+- **Sonido:** activación, volumen y prueba de cada señal
+
+### Apariencia
 
 Tres opciones de tema visual:
 
@@ -243,7 +243,7 @@ Tres opciones de tema visual:
 | **Oscuro** | Fondo oscuro (`#1a1a2e`), texto claro |
 | **Sistema** | Sigue la preferencia del sistema operativo (`prefers-color-scheme`) |
 
-El tema se aplica antes de que la aplicación se renderice (mediante `theme-preboot.js`) para evitar el flash de contenido sin estilo. Al menos 4.8:1 de contraste en texto verde sobre fondos claros (WCAG AA).
+El tema se aplica antes de que la aplicación se renderice (mediante `theme-preboot.js`) para evitar el flash de contenido sin estilo. Al menos 4.8:1 de contraste en texto verde sobre fondos claros (WCAG AA). También puedes cambiar el tamaño del texto de toda la aplicación (de 90% a 140%).
 
 ### Administración de disposiciones de teclado
 
@@ -251,7 +251,7 @@ Puedes gestionar múltiples disposiciones de teclado:
 
 - **Crear** una nueva disposición basada en la disposición KA360 por defecto
 - **Duplicar** una disposición existente para modificarla
-- **Editar** teclas individuales (caracteres, etiquetas, valores con/sin Shift, AltGr)
+- **Editar teclas** en su propia pantalla, con el teclado completo a la vista: carácter, valor con Mayús y con AltGr, o una tecla especial
 - **Seleccionar** la disposición activa para la práctica
 - **Importar/Exportar** disposiciones en formato JSON
 - **Restaurar** una disposición a sus valores KA360 por defecto
@@ -259,7 +259,7 @@ Puedes gestionar múltiples disposiciones de teclado:
 
 Cada disposición mantiene su propio progreso de curso adaptativo. Al cambiar de disposición, se restaura el progreso asociado o se inicia una nueva evaluación inicial.
 
-### Registro de auditoría
+### Registro de actividad
 
 Un registro cronológico local que captura eventos importantes sin telemetría externa:
 
@@ -269,14 +269,14 @@ Un registro cronológico local que captura eventos importantes sin telemetría e
 - Operaciones de borrado de datos
 - Creación/eliminación de disposiciones
 
-Visible desde Configuración > Registro de auditoría.
+Visible desde Configuración > Privacidad y datos > Registro de actividad.
 
-### Zona de peligro
+### Borrar datos
 
-Operaciones destructivas con confirmación explícita:
+En Configuración > Privacidad y datos > Borrar datos…, con confirmación explícita:
 
-- **Borrado selectivo** por categoría: progreso, evaluaciones, estadísticas, historial, preferencias, disposiciones y auditoría
-- **Borrado completo** de todos los datos de la aplicación
+- **Borrado selectivo** por categoría: progreso, evaluaciones, estadísticas, historial, preferencias, disposiciones y registro de actividad
+- **Borrado completo** si marcas todas las categorías
 - Confirmación mediante frase de seguridad visible (captcha de texto local)
 
 ---
@@ -311,7 +311,7 @@ Operaciones destructivas con confirmación explícita:
 6. **Repite o avanza** → Si aprobaste, pasa a la siguiente lección. Si no, repite para consolidar.
 7. **Práctica** → Sigue el curso guiado para reforzar con palabras reales las letras que fallas.
 8. **Progreso** → Monitorea tu progreso general, patrones de error, tiempo acumulado y racha de práctica.
-9. **Ajusta configuración** → Explora los perfiles de sonido, temas, y otras preferencias en Configuración.
+9. **Ajusta configuración** → Explora el sonido, los temas y otras preferencias en Configuración.
 
 ---
 
@@ -321,7 +321,7 @@ Operaciones destructivas con confirmación explícita:
 | ----- | ------ |
 | `Ctrl+Enter` (`⌘+Enter` en macOS) | Empezar o repetir la práctica |
 | `Enter` | Confirmar la línea o la acción de un diálogo |
-| `Esc` | Finalizar intento / Cerrar modal / Cancelar |
+| `Esc` | Finalizar intento / Cerrar una hoja o un diálogo / Volver un paso en el editor de teclas |
 | `Alt+F` | Lección anterior (Retroceder) |
 | `Alt+H` | Lección siguiente (Avanzar) |
 | `Ctrl+Shift+D` | Alternar consola de depuración (solo en versiones con consola de depuración) |
@@ -338,7 +338,7 @@ Operaciones destructivas con confirmación explícita:
 | El teclado visual no coincide | Disposición incorrecta | Ve a Configuración → Teclado → selecciona o importa la disposición correcta |
 | No se puede importar respaldo | Archivo inválido o manipulado | Solo usa respaldos exportados por esta misma aplicación |
 | La frase de contraseña no funciona | Frase incorrecta o datos corruptos | No hay recuperación posible. Debes borrar los datos locales desde las herramientas de desarrollo del navegador |
-| No se escuchan sonidos | Sonido deshabilitado o perfil silencioso | Ve a Configuración → Teclado → Sonido y verifica que esté activado y el perfil no sea "Rojo" |
+| No se escuchan sonidos | Sonido deshabilitado o volumen bajo | Ve a Configuración → Práctica → Sonido, verifica que esté activado y usa la prueba de sonido |
 
 ---
 
