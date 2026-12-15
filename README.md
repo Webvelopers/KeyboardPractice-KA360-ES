@@ -84,7 +84,7 @@ El curso se genera dinámicamente desde la disposición de teclado activa. No es
 
 3. **Ruta de aprendizaje personalizada:**
    - **Inicial:** Curso físico de pares de dedos en el KA360, introduciendo filas y columnas de forma incremental.
-   - **Básico a Élite:** Pistas de prosa española con vocabulario centrado en mecanografía (técnica, ritmo, puntuación, control, fluidez) con un máximo de 5 palabras por línea.
+   - **Básico a Élite:** 30 lecciones por nivel. Cada una practica lo que dice su título (tildes, guiones, la letra ñ, b y v, verbos…) y la meta de velocidad sube poco a poco desde la que tienes hasta la que completa el nivel: 40 PPM en Básico, 60 en Intermedio, 80 en Avanzado y 100 en Experto.
 
 ### Curso guiado con palabras reales (`Práctica`)
 
