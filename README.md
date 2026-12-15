@@ -174,7 +174,7 @@ La interfaz se organiza en cuatro secciones principales, accesibles desde la bar
 | **Aprendizaje** | Curso adaptativo con lecciones y evaluaciones. Muestra qué vas a escribir, las teclas de la lección, la meta y tu último intento. `Todas las lecciones` abre la lista completa. |
 | **Práctica** | Curso guiado con palabras reales que refuerza las letras con errores. También puedes practicar con un texto propio. |
 | **Progreso** | Tres pestañas: **Resumen** (qué continuar, minutos por día, meta de hoy, tendencia de precisión y PPM, teclas que fallas o en las que tardas más y últimas sesiones), **Teclas** (dominio de cada tecla; toca una para ver sus datos) y **Recorrido** (todas las lecciones de `Aprendizaje` o `Práctica`, por etapas). |
-| **Configuración** | Cinco grupos: **General** (instalar la app, versión y actualizaciones), **Práctica** (meta diaria, ayuda visual, líneas visibles y sonido), **Apariencia** (tema y tamaño del texto), **Teclado** (distribuciones y edición de teclas) y **Privacidad y datos** (bloqueo, frase, respaldo, registro de actividad y borrado). |
+| **Configuración** | Cinco grupos: **General** (instalar la app, versión y actualizaciones), **Práctica** (meta diaria, ayuda visual, líneas visibles y sonido), **Apariencia** (tema y tamaño del texto), **Teclado** (distribuciones y edición de teclas) y **Privacidad y datos** (bloqueo, frase, respaldo, almacenamiento permanente, registro de actividad y borrado). |
 
 ---
 
@@ -197,6 +197,8 @@ Puedes exportar e importar respaldos completos o parciales desde Configuración 
 - **Cifrado AES-GCM** con firma de integridad SHA-256.
 - **Importación atómica:** Si algo falla durante la importación, tus datos actuales se conservan intactos.
 - **Cobertura selectiva:** Puedes elegir qué categorías incluir: progreso, evaluaciones adaptativas, estadísticas, historial, preferencias, disposiciones de teclado y registro de actividad.
+- **Aviso de respaldo:** `Privacidad y datos` muestra la fecha del último respaldo completo, y `Progreso` te avisa cuando llevas mucha práctica sin respaldar.
+- **Almacenamiento permanente:** Puedes pedir al navegador que no borre tus datos cuando falte espacio. No sustituye al respaldo.
 
 ### Política de frases de contraseña
 
