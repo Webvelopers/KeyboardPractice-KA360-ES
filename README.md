@@ -315,7 +315,7 @@ En Configuración > Privacidad y datos > Borrar datos…, con confirmación expl
 5. **Evaluación** → Al completar el texto, revisa el resultado y la tecla que más fallaste.
 6. **Repite o avanza** → Si aprobaste, pasa a la siguiente lección. Si no, repite para consolidar.
 7. **Práctica** → Sigue el curso guiado para reforzar con palabras reales las letras que fallas.
-8. **Progreso** → Mira tus minutos por día, tu racha, tu tendencia y las teclas que más te cuestan.
+8. **Progreso** → Mira tus minutos por día, tu racha, tu tendencia y las teclas que más te cuestan ahora. **Practicar estas teclas** abre un refuerzo para ellas sin cambiar tu paso de **Práctica**.
 9. **Ajusta configuración** → Explora el sonido, los temas y otras preferencias en Configuración.
 
 ---
