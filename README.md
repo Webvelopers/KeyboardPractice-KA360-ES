@@ -171,7 +171,7 @@ La interfaz se organiza en cuatro secciones principales, accesibles desde la bar
 | ------- | ----------- |
 | **Aprendizaje** | Curso adaptativo con lecciones y evaluaciones. Muestra qué vas a escribir, las teclas de la lección, la meta y tu último intento. `Todas las lecciones` abre la lista completa. |
 | **Práctica** | Curso guiado con palabras reales que refuerza las letras con errores. |
-| **Progreso** | Tres pestañas: **Teclas** (dominio de cada tecla), **Estadísticas** y **Curso** (ruta de lecciones y su estado). Las estadísticas incluyen KPI generales (PPM promedio, precisión promedio, tiempo total de práctica), patrones de error frecuentes, historial de sesiones recientes (máximo 100) y mapa de lecciones completadas. |
+| **Progreso** | Tres pestañas: **Resumen** (qué continuar, minutos por día, tendencia de precisión y PPM, teclas por reforzar y últimas sesiones), **Teclas** (dominio de cada tecla; toca una para ver sus datos) y **Recorrido** (todas las lecciones de `Aprendizaje` o `Práctica`, por etapas). |
 | **Configuración** | Cuatro grupos: **Práctica** (ayuda visual, líneas visibles y sonido), **Apariencia** (tema y tamaño del texto), **Teclado** (distribuciones y edición de teclas) y **Privacidad y datos** (bloqueo, frase, respaldo, registro de actividad y borrado). |
 
 ---
@@ -305,12 +305,12 @@ En Configuración > Privacidad y datos > Borrar datos…, con confirmación expl
 
 1. **Bienvenida** → Explora la interfaz y familiarízate con los cuatro paneles.
 2. **Diagnóstico inicial** → La aplicación te guiará para escribir texto diagnóstico. Solo relájate y escribe como lo harías normalmente.
-3. **Revisa tu clasificación** → Ve a **Progreso** → **Curso** para ver tu nivel asignado y las lecciones disponibles.
+3. **Revisa tu clasificación** → Ve a **Progreso** → **Recorrido** para ver las lecciones disponibles.
 4. **Aprendizaje** → Selecciona una lección, presiona `Ctrl+Enter` o haz clic en `Empezar` y escribe el texto mostrado.
 5. **Evaluación** → Al completar el texto, revisa el resultado y la tecla que más fallaste.
 6. **Repite o avanza** → Si aprobaste, pasa a la siguiente lección. Si no, repite para consolidar.
 7. **Práctica** → Sigue el curso guiado para reforzar con palabras reales las letras que fallas.
-8. **Progreso** → Monitorea tu progreso general, patrones de error, tiempo acumulado y racha de práctica.
+8. **Progreso** → Mira tus minutos por día, tu racha, tu tendencia y las teclas que más te cuestan.
 9. **Ajusta configuración** → Explora el sonido, los temas y otras preferencias en Configuración.
 
 ---

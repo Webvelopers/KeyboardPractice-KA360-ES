@@ -18,8 +18,8 @@
     <title>KeyboardPractice | Español</title>
     <script src="./theme-preboot.js"></script>
     <link rel="stylesheet" href="./critical.css" />
-    <script type="module" crossorigin src="./app.CQ3lfpzC.js"></script>
-    <link rel="stylesheet" crossorigin href="./app.Bg59Adfn.css">
+    <script type="module" crossorigin src="./app.CuVEfNwc.js"></script>
+    <link rel="stylesheet" crossorigin href="./app.CtTngxQC.css">
   </head>
 <body class="min-h-screen bg-canvas text-label transition-colors">
     <!-- Touch devices in portrait see only this screen (ADR-028, landscape-first); critical.css shows it. -->
@@ -309,112 +309,19 @@
           <div class="stats-panel-header section-panel-header">
             <div>
               <h2 id="stats-title" class="sr-only">Tu progreso</h2>
-              <p id="stats-summary" class="stats-panel-summary section-panel-summary">Sin sesiones registradas.</p>
+              <p id="stats-summary" class="section-panel-summary"></p>
             </div>
             <div id="progress-tabs" class="progress-tabs" role="tablist" aria-label="Vistas del progreso">
-              <button id="progress-tab-keys" class="progress-tab" type="button" role="tab" aria-selected="true" aria-controls="progress-keys">Teclas</button>
-              <button id="progress-tab-stats" class="progress-tab" type="button" role="tab" aria-selected="false" aria-controls="progress-stats" tabindex="-1">Estadísticas</button>
-              <button id="progress-tab-course" class="progress-tab" type="button" role="tab" aria-selected="false" aria-controls="progress-course" tabindex="-1">Curso</button>
+              <button id="progress-tab-summary" class="progress-tab" type="button" role="tab" aria-selected="true" aria-controls="progress-summary">Resumen</button>
+              <button id="progress-tab-keys" class="progress-tab" type="button" role="tab" aria-selected="false" aria-controls="progress-keys" tabindex="-1">Teclas</button>
+              <button id="progress-tab-route" class="progress-tab" type="button" role="tab" aria-selected="false" aria-controls="progress-route" tabindex="-1">Recorrido</button>
             </div>
           </div>
 
-          <div id="progress-keys" class="progress-tabpanel key-mastery" role="tabpanel" aria-labelledby="progress-tab-keys" tabindex="0">
-            <article class="stats-section-card key-mastery-map-card" aria-labelledby="key-mastery-title">
-              <div class="key-mastery-map-header">
-                <h3 id="key-mastery-title" class="stats-section-title">Dominio por tecla</h3>
-                <ul id="key-mastery-legend" class="key-mastery-legend" aria-label="Leyenda de colores"></ul>
-              </div>
-              <div id="key-mastery-map" class="key-mastery-map"></div>
-              <p id="key-mastery-note" class="key-mastery-note"></p>
-            </article>
-            <div class="key-mastery-side">
-              <div id="key-mastery-kpis" class="key-mastery-kpis" role="list" aria-label="Resumen por tecla"></div>
-              <article class="stats-section-card" aria-labelledby="key-mastery-learned-title">
-                <h3 id="key-mastery-learned-title" class="stats-section-title">Más aprendidas</h3>
-                <div id="key-mastery-learned" class="key-mastery-list" role="list" aria-labelledby="key-mastery-learned-title"></div>
-              </article>
-              <article class="stats-section-card" aria-labelledby="key-mastery-weak-title">
-                <h3 id="key-mastery-weak-title" class="stats-section-title">Con más errores</h3>
-                <div id="key-mastery-weak" class="key-mastery-list" role="list" aria-labelledby="key-mastery-weak-title"></div>
-              </article>
-            </div>
-          </div>
-
-          <div id="progress-stats" class="progress-tabpanel" role="tabpanel" aria-labelledby="progress-tab-stats" hidden>
-            <div id="stats-content" class="stats-content">
-              <div id="stats-kpi-grid" class="stats-kpi-grid" role="list" aria-label="Indicadores generales de práctica"></div>
-
-              <div class="stats-detail-grid">
-                <article class="stats-section-card" aria-labelledby="stats-errors-title">
-                  <h3 id="stats-errors-title" class="stats-section-title">Patrones a corregir</h3>
-                  <div id="stats-error-list" class="stats-list" role="list" aria-labelledby="stats-errors-title" tabindex="0"></div>
-                </article>
-
-                <article class="stats-section-card" aria-labelledby="stats-history-title">
-                  <h3 id="stats-history-title" class="stats-section-title">Últimas sesiones</h3>
-                  <div id="stats-history-list" class="stats-list" role="list" aria-labelledby="stats-history-title" tabindex="0"></div>
-                </article>
-              </div>
-
-              <article class="stats-section-card" aria-labelledby="stats-lessons-title">
-                <div class="stats-route-header">
-                  <h3 id="stats-lessons-title" class="stats-section-title">Ruta de aprendizaje</h3>
-                  <p class="stats-route-legend">✓ dominada · ↻ repaso pendiente · número resaltado: abierta · borde punteado: bloqueada</p>
-                </div>
-                <div id="stats-lesson-grid" class="stats-route"></div>
-              </article>
-            </div>
-          </div>
-
-          <div id="progress-course" class="progress-tabpanel practice-route-panel" role="tabpanel" aria-labelledby="progress-tab-course" hidden>
-            <div class="progress-course-header">
-              <div>
-                <h3 id="course-title" class="stats-section-title">Cargando curso</h3>
-                <p id="course-summary" class="section-panel-summary">Ruta, criterios y estado de práctica.</p>
-              </div>
-              <p class="course-progress-pill"><span id="course-progress">0%</span> <span>de avance</span></p>
-            </div>
-
-            <!-- Landscape master-detail (ADR-028): lessons left, current lesson detail right; each pane scrolls. -->
-            <div class="practice-route-body">
-              <section class="route-card route-lessons-pane" aria-label="Selector de prácticas del curso">
-                <div id="lesson-list" aria-label="Selector de prácticas del curso"></div>
-              </section>
-
-              <div class="route-detail-pane" role="region" aria-label="Detalle de la lección actual" tabindex="0">
-                <section class="route-card">
-                  <h3 class="card-heading">Evaluación</h3>
-                  <div id="criteria-list" class="criteria-list"></div>
-                </section>
-
-                <section class="route-card">
-                  <h3 class="card-heading">Último resultado</h3>
-                  <p id="last-session" class="card-body">Tu primer resultado aparecerá aquí.</p>
-                </section>
-
-                <section class="route-card">
-                  <h3 class="card-heading">Cómo desbloqueas el avance</h3>
-                  <ul class="route-rules">
-                    <li><span class="route-rule-value">95%</span><span>precisión mínima.</span></li>
-                    <li><span class="route-rule-value">Tiempo</span><span>completar dentro del tiempo máximo objetivo de la práctica.</span></li>
-                    <li><span class="route-rule-value">5%</span><span>errores máximos permitidos.</span></li>
-                    <li><span class="route-rule-value">PPM</span><span>según dificultad de la lección.</span></li>
-                  </ul>
-                </section>
-
-                <section class="route-card">
-                  <h3 class="card-heading">Cómo funciona</h3>
-                  <ol class="route-howto">
-                    <li><strong>Empezar:</strong> enfoca el área de práctica, reinicia el temporizador y bloquea cambios de lección.</li>
-                    <li><strong>Detener:</strong> guarda métricas, evalúa precisión, PPM, errores y tiempo máximo objetivo.</li>
-                    <li><strong>Repetir:</strong> borra el intento actual o prepara una nueva repetición sin cambiar el progreso aprobado.</li>
-                    <li><strong>Siguiente:</strong> aparece habilitado solo cuando la próxima lección fue desbloqueada.</li>
-                    <li><strong>Atajos:</strong> Ctrl+Enter (⌘+Enter en macOS) para iniciar o repetir, Esc para detener, Alt+F para el reto anterior, Alt+H (⌘+H en macOS) para el siguiente y Enter para cerrar los mensajes de resultado.</li>
-                  </ol>
-                </section>
-              </div>
-            </div>
-          </div>
+          <!-- Filled by features/stats/stats-view.js. -->
+          <div id="progress-summary" class="progress-tabpanel" role="tabpanel" aria-labelledby="progress-tab-summary"></div>
+          <div id="progress-keys" class="progress-tabpanel" role="tabpanel" aria-labelledby="progress-tab-keys" hidden></div>
+          <div id="progress-route" class="progress-tabpanel" role="tabpanel" aria-labelledby="progress-tab-route" hidden></div>
         </section>
       </main>
       </div>
