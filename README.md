@@ -172,7 +172,7 @@ La interfaz se organiza en cuatro secciones principales, accesibles desde la bar
 | **Aprendizaje** | Curso adaptativo con lecciones y evaluaciones. Muestra qué vas a escribir, las teclas de la lección, la meta y tu último intento. `Todas las lecciones` abre la lista completa. |
 | **Práctica** | Curso guiado con palabras reales que refuerza las letras con errores. |
 | **Progreso** | Tres pestañas: **Resumen** (qué continuar, minutos por día, tendencia de precisión y PPM, teclas por reforzar y últimas sesiones), **Teclas** (dominio de cada tecla; toca una para ver sus datos) y **Recorrido** (todas las lecciones de `Aprendizaje` o `Práctica`, por etapas). |
-| **Configuración** | Cuatro grupos: **Práctica** (ayuda visual, líneas visibles y sonido), **Apariencia** (tema y tamaño del texto), **Teclado** (distribuciones y edición de teclas) y **Privacidad y datos** (bloqueo, frase, respaldo, registro de actividad y borrado). |
+| **Configuración** | Cinco grupos: **General** (instalar la app, versión y actualizaciones), **Práctica** (ayuda visual, líneas visibles y sonido), **Apariencia** (tema y tamaño del texto), **Teclado** (distribuciones y edición de teclas) y **Privacidad y datos** (bloqueo, frase, respaldo, registro de actividad y borrado). |
 
 ---
 
@@ -226,6 +226,11 @@ No se cargan recursos externos, scripts de terceros, fuentes CDN ni servicios de
 ---
 
 ## Panel de Configuración detallado
+
+### General
+
+- **Instalar la app:** muestra la versión actual y abre la instalación del navegador; si el navegador no la ofrece, explica los pasos
+- **Buscar actualizaciones:** comprueba si hay una versión nueva y permite aplicarla con **Actualizar ahora**
 
 ### Práctica
 
@@ -283,9 +288,9 @@ En Configuración > Privacidad y datos > Borrar datos…, con confirmación expl
 
 ## PWA (Aplicación Web Progresiva)
 
-- **Instalable:** Manifiesto para agregar a la pantalla de inicio como aplicación independiente.
+- **Instalable:** Manifiesto para agregar a la pantalla de inicio como aplicación independiente, también desde Configuración > General.
 - **Offline completo:** Service Worker con estrategia Cache First — después de la primera carga, todos los recursos se sirven desde la caché local.
-- **Actualizaciones controladas:** Cuando hay una nueva versión disponible, aparece un banner con las opciones **Actualizar ahora** y **Más tarde**. La actualización no se aplica sin tu consentimiento.
+- **Actualizaciones controladas:** Cuando hay una nueva versión disponible, aparece un banner con las opciones **Actualizar ahora** y **Más tarde**. La actualización no se aplica sin tu consentimiento. También puedes buscarla en Configuración > General.
 
 ---
 
