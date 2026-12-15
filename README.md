@@ -96,7 +96,10 @@ La sección **Práctica** enseña las teclas escribiendo palabras reales en espa
 4. **Repetición:** después del refuerzo vuelve el mismo paso con palabras nuevas. El paso siguiente se abre cuando ya no hay letras débiles y la precisión es de al menos 92 %, sin velocidad mínima.
 5. **Práctica continua:** el último paso usa frases reales, con más de las letras que más fallas. Eliges 1, 3 o 5 minutos; al cumplirse el tiempo, termina con la línea que estás escribiendo.
 
-`Escribir mi texto` te deja pegar un texto propio de hasta 2000 caracteres y practicar con él, sin nota mínima. El texto no se guarda: solo quedan tus resultados.
+`Más prácticas` reúne lo que está fuera del curso:
+
+- **Números y símbolos:** nueve temas con uso real (cifras, fechas, horas, precios, paréntesis, correos y otros signos). Cada intento trae un texto nuevo, con lo que tu teclado puede escribir.
+- **Escribir mi texto:** te deja pegar un texto propio de hasta 2000 caracteres y practicar con él, sin nota mínima. El texto no se guarda: solo quedan tus resultados.
 
 El progreso de `Práctica` es independiente del curso adaptativo de `Aprendizaje`.
 
@@ -172,7 +175,7 @@ La interfaz se organiza en cuatro secciones principales, accesibles desde la bar
 | Sección | Descripción |
 | ------- | ----------- |
 | **Aprendizaje** | Curso adaptativo con lecciones y evaluaciones. Muestra qué vas a escribir, las teclas de la lección, la meta y tu último intento. `Todas las lecciones` abre la lista completa. |
-| **Práctica** | Curso guiado con palabras reales que refuerza las letras con errores. También puedes practicar con un texto propio. |
+| **Práctica** | Curso guiado con palabras reales que refuerza las letras con errores. En **Más prácticas** tienes números y símbolos, y puedes usar un texto propio. |
 | **Progreso** | Tres pestañas: **Resumen** (qué continuar, minutos por día, meta de hoy, tendencia de precisión y PPM, teclas que fallas o en las que tardas más y últimas sesiones), **Teclas** (dominio de cada tecla; toca una para ver sus datos) y **Recorrido** (todas las lecciones de `Aprendizaje` o `Práctica`, por etapas). |
 | **Configuración** | Cinco grupos: **General** (instalar la app, versión y actualizaciones), **Práctica** (meta diaria, ayuda visual, líneas visibles y sonido), **Apariencia** (tema y tamaño del texto), **Teclado** (distribuciones y edición de teclas) y **Privacidad y datos** (bloqueo, frase, respaldo, almacenamiento permanente, registro de actividad y borrado). |
 
