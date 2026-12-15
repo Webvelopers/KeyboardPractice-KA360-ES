@@ -91,10 +91,12 @@ El curso se genera dinámicamente desde la disposición de teclado activa. No es
 La sección **Práctica** enseña las teclas escribiendo palabras reales en español y se detiene a trabajar las letras que fallas:
 
 1. **Prueba inicial (opcional):** califica cada letra y marca los pasos que ya dominas. Termina antes si detecta muchos errores (8 letras falladas entre las últimas 30, o 15 pulsaciones equivocadas en la misma letra). `Empezar desde cero` la omite y `Repetir prueba`, dentro de `Todos los pasos`, la ofrece de nuevo.
-2. **23 pasos:** cada uno agrega de una a tres letras, desde la fila base hasta las filas superior e inferior, acentos, mayúsculas y signos. Solo usa palabras con letras ya enseñadas, y frases reales en el paso de los signos.
+2. **23 pasos:** cada uno agrega de una a tres letras, desde la fila base hasta las filas superior e inferior, acentos, mayúsculas y signos. Solo usa palabras con letras ya enseñadas, y frases reales en los pasos de los signos. Si tu distribución escribe `¿ ? ¡ !`, hay dos pasos más; asigna sus teclas en Configuración > Teclado.
 3. **Pausa con refuerzo:** si una letra falla tres veces, la práctica se detiene al terminar la línea y genera una lección corta para esa letra. También la genera al final de la práctica si alguna letra quedó débil.
 4. **Repetición:** después del refuerzo vuelve el mismo paso con palabras nuevas. El paso siguiente se abre cuando ya no hay letras débiles y la precisión es de al menos 92 %, sin velocidad mínima.
 5. **Práctica continua:** el último paso usa frases reales, con más de las letras que más fallas. Eliges 1, 3 o 5 minutos; al cumplirse el tiempo, termina con la línea que estás escribiendo.
+
+`Escribir mi texto` te deja pegar un texto propio de hasta 2000 caracteres y practicar con él, sin nota mínima. El texto no se guarda: solo quedan tus resultados.
 
 El progreso de `Práctica` es independiente del curso adaptativo de `Aprendizaje`.
 
@@ -170,8 +172,8 @@ La interfaz se organiza en cuatro secciones principales, accesibles desde la bar
 | Sección | Descripción |
 | ------- | ----------- |
 | **Aprendizaje** | Curso adaptativo con lecciones y evaluaciones. Muestra qué vas a escribir, las teclas de la lección, la meta y tu último intento. `Todas las lecciones` abre la lista completa. |
-| **Práctica** | Curso guiado con palabras reales que refuerza las letras con errores. |
-| **Progreso** | Tres pestañas: **Resumen** (qué continuar, minutos por día, meta de hoy, tendencia de precisión y PPM, teclas por reforzar y últimas sesiones), **Teclas** (dominio de cada tecla; toca una para ver sus datos) y **Recorrido** (todas las lecciones de `Aprendizaje` o `Práctica`, por etapas). |
+| **Práctica** | Curso guiado con palabras reales que refuerza las letras con errores. También puedes practicar con un texto propio. |
+| **Progreso** | Tres pestañas: **Resumen** (qué continuar, minutos por día, meta de hoy, tendencia de precisión y PPM, teclas que fallas o en las que tardas más y últimas sesiones), **Teclas** (dominio de cada tecla; toca una para ver sus datos) y **Recorrido** (todas las lecciones de `Aprendizaje` o `Práctica`, por etapas). |
 | **Configuración** | Cinco grupos: **General** (instalar la app, versión y actualizaciones), **Práctica** (meta diaria, ayuda visual, líneas visibles y sonido), **Apariencia** (tema y tamaño del texto), **Teclado** (distribuciones y edición de teclas) y **Privacidad y datos** (bloqueo, frase, respaldo, registro de actividad y borrado). |
 
 ---
