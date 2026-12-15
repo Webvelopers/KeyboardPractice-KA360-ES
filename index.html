@@ -18,8 +18,8 @@
     <title>KeyboardPractice | Español</title>
     <script src="./theme-preboot.js"></script>
     <link rel="stylesheet" href="./critical.css" />
-    <script type="module" crossorigin src="./app.DMWHel-6.js"></script>
-    <link rel="stylesheet" crossorigin href="./app.DzCkZ0H8.css">
+    <script type="module" crossorigin src="./app.dzi-Vh3w.js"></script>
+    <link rel="stylesheet" crossorigin href="./app.BcWZQOZR.css">
   </head>
 <body class="min-h-screen bg-canvas text-label transition-colors">
     <!-- Touch devices in portrait see only this screen (ADR-028, landscape-first); critical.css shows it. -->
@@ -110,60 +110,53 @@
         </header>
 
         <main id="main-content" class="app-main" tabindex="-1" data-active-section="practice">
-          <h1 id="app-section-title" class="app-large-title">Aprendizaje</h1>
+          <div class="app-title-row">
+            <h1 id="app-section-title" class="app-large-title">Aprendizaje</h1>
+            <button id="course-steps-button" class="app-title-action" type="button" aria-haspopup="dialog">Todas las lecciones</button>
+          </div>
           <p id="storage-warning" class="storage-warning-banner hidden" role="status"></p>
           <p id="app-section-announcer" class="sr-only" aria-live="polite"></p>
           <section id="practice-panel" class="practice-panel app-panel" aria-labelledby="active-lesson-title" data-app-section="practice">
-          <div class="practice-panel-header">
+          <div class="practice-start-card">
             <div class="practice-title-block">
+              <div class="practice-start-status">
+                <p id="summary-status" class="summary-eyebrow"></p>
+                <div class="summary-progress">
+                  <span class="summary-progress-track" aria-hidden="true"><span id="summary-progress-fill" class="summary-progress-fill"></span></span>
+                  <p id="summary-progress" class="summary-progress-value">0% del curso</p>
+                </div>
+              </div>
               <h2 id="active-lesson-title" class="practice-panel-title">Cargando</h2>
               <p id="active-lesson-objective" class="practice-panel-summary"></p>
             </div>
-            <div class="practice-metric-grid" aria-label="Métricas de práctica en vivo">
-              <div class="metric-card"><p id="metric-wpm" class="metric-value">0</p><p class="metric-label">PPM</p></div>
-              <div class="metric-card"><p id="metric-accuracy" class="metric-value">100%</p><p class="metric-label">Precisión</p></div>
-              <div class="metric-card"><p id="metric-errors" class="metric-value">0</p><p class="metric-label">Errores</p></div>
-              <div class="metric-card metric-card--result" aria-label="Racha actual de caracteres correctos"><p id="metric-streak" class="metric-value">0</p><p class="metric-label">Racha</p></div>
-              <div class="metric-card metric-card--result"><p id="metric-time" class="metric-value">00:00</p><p class="metric-label">Tiempo</p></div>
+            <div id="summary-keys" class="summary-focus-keyboard" role="img" aria-label="Teclado virtual con teclas foco activas"></div>
+            <p id="practice-goal" class="practice-goal"></p>
+            <div class="primary-action-stack" role="group" aria-label="Controles de práctica">
+              <button id="start-button" class="control-button control-button-primary" type="button" aria-label="Empezar práctica, atajo Ctrl+Enter" data-tooltip="Empezar práctica" title="Empezar práctica · Ctrl+Enter"><span id="primary-action-icon" class="control-icon" aria-hidden="true">▶</span><span id="primary-action-label" class="control-action-label">Empezar</span><span id="primary-action-shortcut" class="control-shortcut">Ctrl+Enter</span></button>
+              <button id="finish-button" class="hidden" type="button" aria-hidden="true" disabled></button>
+              <button id="reset-button" class="hidden" type="button" aria-hidden="true" disabled></button>
+              <button id="guided-action-button" class="control-button control-button-guided" type="button" hidden></button>
             </div>
           </div>
 
-          <div id="main-practice-dashboard" class="main-practice-dashboard" aria-label="Tablero principal de práctica">
-            <article class="practice-summary-card" aria-labelledby="summary-lesson-title">
-              <div>
-                <p id="summary-status" class="summary-eyebrow">Sesión en curso</p>
-                <h3 id="summary-lesson-title" class="summary-title">Preparando tu entrenamiento</h3>
-                <p id="summary-objective" class="summary-objective">Ajustando la siguiente práctica a tu progreso.</p>
-              </div>
-              <div class="summary-meta-grid" aria-label="Resumen de la práctica activa">
-                <div><span class="summary-meta-label">Teclas foco</span><div id="summary-keys" class="summary-focus-keyboard" aria-label="Teclado virtual con teclas foco activas"></div></div>
-                <div class="summary-progress-block">
-                  <p id="summary-progress" class="summary-progress-value">0%</p>
-                  <p class="summary-meta-label">Avance</p>
-                </div>
-              </div>
-            </article>
-
-            <article class="action-card side-card">
-              <h3 class="card-heading">Acciones</h3>
-              <div class="primary-action-stack" aria-label="Controles de práctica con atajos de teclado">
-                <button id="start-button" class="control-button control-button-primary" type="button" aria-label="Iniciar práctica, atajo Ctrl+Enter" data-tooltip="Iniciar práctica" title="Iniciar práctica · Ctrl+Enter"><span id="primary-action-icon" class="control-icon" aria-hidden="true">▶</span><span id="primary-action-label" class="control-action-label">Iniciar</span><span id="primary-action-shortcut" class="control-shortcut">Ctrl+Enter</span></button>
-                <button id="finish-button" class="hidden" type="button" aria-hidden="true" disabled></button>
-                <button id="reset-button" class="hidden" type="button" aria-hidden="true" disabled></button>
-                <button id="prev-button" class="control-button control-button-nav" type="button" aria-label="Reto anterior, atajo Alt+F" data-tooltip="Reto anterior" title="Reto anterior · Alt+F" disabled><span class="control-icon" aria-hidden="true">⏮</span><span class="control-action-label">Anterior</span><span class="control-shortcut">Alt+F</span></button>
-                <button id="next-button" class="control-button control-button-nav" type="button" aria-label="Siguiente reto, atajo Alt+H" data-tooltip="Siguiente reto" title="Siguiente reto · Alt+H" disabled><span class="control-icon" aria-hidden="true">⏭</span><span class="control-action-label">Siguiente</span><span class="control-shortcut">Alt+H</span></button>
-                <button id="guided-action-button" class="control-button control-button-guided" type="button" hidden></button>
-              </div>
-            </article>
-
-            <article class="focus-feedback-card dashboard-feedback-card" aria-labelledby="feedback-title" data-tone="info">
-              <div class="feedback-card-header">
-                <h3 id="feedback-title" class="card-heading">Feedback inmediato</h3>
-              </div>
-              <p id="feedback" class="feedback-message" role="status" aria-live="polite" aria-atomic="true" data-tone="info"><span class="feedback-title">Coloca tus manos, respira y empieza cuando estés listo.</span></p>
-            </article>
-
+          <div class="practice-attempt-row">
+            <button id="prev-button" class="control-button control-button-nav" type="button" aria-label="Reto anterior, atajo Alt+F" data-tooltip="Reto anterior" title="Reto anterior · Alt+F" disabled><span class="control-icon" aria-hidden="true">‹</span><span class="control-action-label">Anterior</span><span class="control-shortcut">Alt+F</span></button>
+            <p id="last-attempt" class="practice-last-attempt"></p>
+            <button id="next-button" class="control-button control-button-nav" type="button" aria-label="Siguiente reto, atajo Alt+H" data-tooltip="Siguiente reto" title="Siguiente reto · Alt+H" disabled><span class="control-action-label">Siguiente</span><span class="control-shortcut">Alt+H</span><span class="control-icon" aria-hidden="true">›</span></button>
           </div>
+
+          <div class="practice-metric-grid" aria-label="Métricas de práctica en vivo">
+            <div class="metric-card"><p id="metric-wpm" class="metric-value">0</p><p class="metric-label">PPM</p></div>
+            <div class="metric-card"><p id="metric-accuracy" class="metric-value">100%</p><p class="metric-label">Precisión</p></div>
+            <div class="metric-card"><p id="metric-errors" class="metric-value">0</p><p class="metric-label">Errores</p></div>
+            <div class="metric-card metric-card--result" aria-label="Racha actual de caracteres correctos"><p id="metric-streak" class="metric-value">0</p><p class="metric-label">Racha</p></div>
+            <div class="metric-card metric-card--result"><p id="metric-time" class="metric-value">00:00</p><p class="metric-label">Tiempo</p></div>
+          </div>
+
+          <article class="focus-feedback-card dashboard-feedback-card" aria-labelledby="feedback-title" data-tone="info">
+            <h3 id="feedback-title" class="sr-only">Feedback inmediato</h3>
+            <p id="feedback" class="feedback-message" role="status" aria-live="polite" aria-atomic="true" data-tone="info"><span class="feedback-title">Coloca tus manos, respira y empieza cuando estés listo.</span></p>
+          </article>
 
           <div class="lesson-line-progress-stage">
             <div class="lesson-line-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Progreso del ejercicio">
@@ -182,7 +175,7 @@
 
               <div class="focus-practice-only">
                 <h3 class="sr-only">Texto a dominar</h3>
-                <p id="exercise-target-instructions" class="sr-only">Área de práctica. Pulsa Iniciar (Ctrl+Enter) y escribe el texto mostrado. Enter confirma líneas no finales; Tab sale del área.</p>
+                <p id="exercise-target-instructions" class="sr-only">Área de práctica. Pulsa Empezar (Ctrl+Enter) y escribe el texto mostrado. Enter confirma líneas no finales; Tab sale del área.</p>
                 <div id="exercise-target" class="target-text" role="region" tabindex="0" aria-label="Texto objetivo de práctica. Escribe las teclas indicadas." aria-describedby="exercise-target-instructions feedback metric-progress"></div>
               </div>
 
@@ -412,7 +405,7 @@
                 <section class="route-card">
                   <h3 class="card-heading">Cómo funciona</h3>
                   <ol class="route-howto">
-                    <li><strong>Iniciar:</strong> enfoca el área de práctica, reinicia el temporizador y bloquea cambios de lección.</li>
+                    <li><strong>Empezar:</strong> enfoca el área de práctica, reinicia el temporizador y bloquea cambios de lección.</li>
                     <li><strong>Detener:</strong> guarda métricas, evalúa precisión, PPM, errores y tiempo máximo objetivo.</li>
                     <li><strong>Repetir:</strong> borra el intento actual o prepara una nueva repetición sin cambiar el progreso aprobado.</li>
                     <li><strong>Siguiente:</strong> aparece habilitado solo cuando la próxima lección fue desbloqueada.</li>

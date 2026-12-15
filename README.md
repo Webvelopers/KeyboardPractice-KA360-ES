@@ -90,7 +90,7 @@ El curso se genera dinámicamente desde la disposición de teclado activa. No es
 
 La sección **Práctica** enseña las teclas escribiendo palabras reales en español y se detiene a trabajar las letras que fallas:
 
-1. **Prueba inicial (opcional):** califica cada letra y marca los pasos que ya dominas. Termina antes si detecta muchos errores (8 letras falladas entre las últimas 30, o 15 pulsaciones equivocadas en la misma letra). `Empezar desde cero` la omite y `Repetir prueba` la ofrece de nuevo.
+1. **Prueba inicial (opcional):** califica cada letra y marca los pasos que ya dominas. Termina antes si detecta muchos errores (8 letras falladas entre las últimas 30, o 15 pulsaciones equivocadas en la misma letra). `Empezar desde cero` la omite y `Repetir prueba`, dentro de `Todos los pasos`, la ofrece de nuevo.
 2. **23 pasos:** cada uno agrega de una a tres letras, desde la fila base hasta las filas superior e inferior, acentos, mayúsculas y signos. Solo usa palabras con letras ya enseñadas.
 3. **Pausa con refuerzo:** si una letra falla tres veces, la práctica se detiene al terminar la línea y genera una lección corta para esa letra. También la genera al final de la práctica si alguna letra quedó débil.
 4. **Repetición:** después del refuerzo vuelve el mismo paso con palabras nuevas. El paso siguiente se abre cuando ya no hay letras débiles y la precisión es de al menos 92 %, sin velocidad mínima.
@@ -101,8 +101,7 @@ El progreso de `Práctica` es independiente del curso adaptativo de `Aprendizaje
 ### Práctica de mecanografía
 
 - **Texto objetivo** con resaltado caracter por caracter en tiempo real: color verde para aciertos, rojo para errores.
-- **Campo de escritura** con prevención de autocompletado, pegado, y entrada de métodos de escritura asistida.
-- **Métricas en vivo:** PPM (palabras por minuto), precisión (%), errores acumulados, tiempo transcurrido y avance de la línea.
+- **Métricas en vivo:** PPM (palabras por minuto), precisión (%), errores y avance de la línea. El tiempo y la mejor racha aparecen en el resultado.
 - **Finalización correcta:** El intento termina cuando se cubre la longitud completa del texto objetivo, incluso si hay errores registrados.
 - **5 repeticiones** del texto objetivo por lección para reforzar la memoria muscular.
 - **Selector de lección activa** bloqueado solo mientras hay una sesión en curso.
@@ -134,18 +133,18 @@ Durante la práctica, se muestra un teclado Kinesis Advantage 360 interactivo qu
 
 Al iniciar una práctica, los elementos secundarios (encabezado, barra lateral, teclado visual y panel de curso) se ocultan automáticamente para reducir distracciones. Al finalizar el intento, todo se restaura. Puedes mantener el teclado visual visible si lo prefieres.
 
-### Análisis de errores
+### Resultado del intento
 
-Al completar una práctica con errores, un dashboard modal muestra un análisis detallado estilo Power BI:
+Cada intento termina en un solo mensaje, igual en `Aprendizaje` y en `Práctica`:
 
-- **Teclas críticas:** Las teclas donde cometes más errores.
-- **Patrones de sustitución:** Qué tecla escribes en lugar de la correcta (ej. `e` → `r`).
-- **Distribución de fallos:** Mapa visual de errores por dedo y fila.
-- **Progresión de errores:** Cómo evolucionan los errores a lo largo del intento.
+- **Resultado:** qué pasó y, en las lecciones, de 0 a 3 estrellas.
+- **Cifras:** PPM, precisión, tiempo y mejor racha.
+- **Tecla más fallada:** cuál fue y qué tecla escribiste en su lugar.
+- **Qué sigue:** el botón lo dice (`Siguiente lección`, `Empezar refuerzo`, `Volver a la lección`).
 
 ### Pausa inteligente (Smart Stop)
 
-En `Aprendizaje`, si se supera el umbral de errores o el tiempo máximo antes de completar el texto, la práctica se detiene automáticamente para evitar el sobreentrenamiento incorrecto. Puedes revisar el análisis de errores y cerrar para continuar.
+En `Aprendizaje`, si se supera el umbral de errores o el tiempo máximo antes de completar el texto, la práctica se detiene automáticamente para evitar el sobreentrenamiento incorrecto. El mensaje indica la tecla que más fallaste.
 
 ### Sonidos mecánicos Cherry MX
 
@@ -176,7 +175,7 @@ La interfaz se organiza en cuatro secciones principales, accesibles desde la bar
 
 | Sección | Descripción |
 | ------- | ----------- |
-| **Aprendizaje** | Curso adaptativo con lecciones y evaluaciones. Muestra el texto objetivo, campo de escritura, teclado visual, métricas en vivo, selector de lección y panel de criterios. |
+| **Aprendizaje** | Curso adaptativo con lecciones y evaluaciones. Muestra qué vas a escribir, las teclas de la lección, la meta y tu último intento. `Todas las lecciones` abre la lista completa. |
 | **Práctica** | Curso guiado con palabras reales que refuerza las letras con errores. |
 | **Progreso** | Tres pestañas: **Teclas** (dominio de cada tecla), **Estadísticas** y **Curso** (ruta de lecciones y su estado). Las estadísticas incluyen KPI generales (PPM promedio, precisión promedio, tiempo total de práctica), patrones de error frecuentes, historial de sesiones recientes (máximo 100) y mapa de lecciones completadas. |
 | **Configuración** | Ajustes de tema, administración de disposiciones de teclado, perfiles de sonido, exportación e importación de respaldos cifrados, registro de auditoría y zona de peligro para borrado selectivo de datos. |
@@ -307,8 +306,8 @@ Operaciones destructivas con confirmación explícita:
 1. **Bienvenida** → Explora la interfaz y familiarízate con los cuatro paneles.
 2. **Diagnóstico inicial** → La aplicación te guiará para escribir texto diagnóstico. Solo relájate y escribe como lo harías normalmente.
 3. **Revisa tu clasificación** → Ve a **Progreso** → **Curso** para ver tu nivel asignado y las lecciones disponibles.
-4. **Aprendizaje** → Selecciona una lección, presiona `Ctrl+Enter` o haz clic en `Iniciar` y escribe el texto mostrado.
-5. **Evaluación** → Al completar el texto, revisa los criterios de aprobación y el análisis de errores si los hubo.
+4. **Aprendizaje** → Selecciona una lección, presiona `Ctrl+Enter` o haz clic en `Empezar` y escribe el texto mostrado.
+5. **Evaluación** → Al completar el texto, revisa el resultado y la tecla que más fallaste.
 6. **Repite o avanza** → Si aprobaste, pasa a la siguiente lección. Si no, repite para consolidar.
 7. **Práctica** → Sigue el curso guiado para reforzar con palabras reales las letras que fallas.
 8. **Progreso** → Monitorea tu progreso general, patrones de error, tiempo acumulado y racha de práctica.
@@ -320,7 +319,7 @@ Operaciones destructivas con confirmación explícita:
 
 | Atajo | Acción |
 | ----- | ------ |
-| `Ctrl+Enter` (`⌘+Enter` en macOS) | Iniciar o repetir la práctica |
+| `Ctrl+Enter` (`⌘+Enter` en macOS) | Empezar o repetir la práctica |
 | `Enter` | Confirmar la línea o la acción de un diálogo |
 | `Esc` | Finalizar intento / Cerrar modal / Cancelar |
 | `Alt+F` | Lección anterior (Retroceder) |
