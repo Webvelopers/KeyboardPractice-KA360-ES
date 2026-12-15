@@ -91,10 +91,10 @@ El curso se genera dinámicamente desde la disposición de teclado activa. No es
 La sección **Práctica** enseña las teclas escribiendo palabras reales en español y se detiene a trabajar las letras que fallas:
 
 1. **Prueba inicial (opcional):** califica cada letra y marca los pasos que ya dominas. Termina antes si detecta muchos errores (8 letras falladas entre las últimas 30, o 15 pulsaciones equivocadas en la misma letra). `Empezar desde cero` la omite y `Repetir prueba`, dentro de `Todos los pasos`, la ofrece de nuevo.
-2. **23 pasos:** cada uno agrega de una a tres letras, desde la fila base hasta las filas superior e inferior, acentos, mayúsculas y signos. Solo usa palabras con letras ya enseñadas.
+2. **23 pasos:** cada uno agrega de una a tres letras, desde la fila base hasta las filas superior e inferior, acentos, mayúsculas y signos. Solo usa palabras con letras ya enseñadas, y frases reales en el paso de los signos.
 3. **Pausa con refuerzo:** si una letra falla tres veces, la práctica se detiene al terminar la línea y genera una lección corta para esa letra. También la genera al final de la práctica si alguna letra quedó débil.
 4. **Repetición:** después del refuerzo vuelve el mismo paso con palabras nuevas. El paso siguiente se abre cuando ya no hay letras débiles y la precisión es de al menos 92 %, sin velocidad mínima.
-5. **Práctica continua:** el último paso usa todas las palabras, con más de las letras que más fallas.
+5. **Práctica continua:** el último paso usa frases reales, con más de las letras que más fallas. Eliges 1, 3 o 5 minutos; al cumplirse el tiempo, termina con la línea que estás escribiendo.
 
 El progreso de `Práctica` es independiente del curso adaptativo de `Aprendizaje`.
 
