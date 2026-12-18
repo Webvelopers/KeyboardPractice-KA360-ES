@@ -103,6 +103,10 @@ La sección **Práctica** enseña las teclas escribiendo palabras reales en espa
 
 El progreso de `Práctica` es independiente del curso adaptativo de `Aprendizaje`.
 
+### Calentamiento del día
+
+Antes de la primera práctica del día, `Aprendizaje` y `Práctica` te ofrecen **Calentar 1 minuto** con un máximo de cuatro teclas: las que han empeorado y las que llevas más tiempo sin usar, también números y signos. Es opcional, no tiene nota y no cambia tu curso.
+
 ### Práctica de mecanografía
 
 - **Texto objetivo** con resaltado caracter por caracter en tiempo real: color verde para aciertos, rojo para errores.
@@ -125,7 +129,8 @@ En `Aprendizaje`, al finalizar cada intento, se evalúan todos estos criterios. 
 
 - Las lecciones con PPM objetivo ≥ 100 requieren **2 intentos exitosos** para ser dominadas.
 - Las lecciones fallidas **no degradan** una lección ya dominada.
-- Los ejercicios con errores se agregan a una **cola de repaso** (hasta 20 ítems) para reforzar el aprendizaje.
+- Los ejercicios con errores se agregan a una **cola de repaso** (hasta 60 ítems) para reforzar el aprendizaje.
+- Las lecciones dominadas vuelven a repasarse después de **1, 3, 7, 14 y 30 días**. Si fallas un repaso, se empieza otra vez desde un día.
 
 ### Teclado visual KA360
 
@@ -176,8 +181,8 @@ La interfaz se organiza en cuatro secciones principales, accesibles desde la bar
 | ------- | ----------- |
 | **Aprendizaje** | Curso adaptativo con lecciones y evaluaciones. Muestra qué vas a escribir, las teclas de la lección, la meta y tu último intento. `Todas las lecciones` abre la lista completa. |
 | **Práctica** | Curso guiado con palabras reales que refuerza las letras con errores. En **Más prácticas** tienes números y símbolos, y puedes usar un texto propio. |
-| **Progreso** | Tres pestañas: **Resumen** (qué continuar, minutos por día, meta de hoy, tendencia de precisión y PPM, teclas que fallas o en las que tardas más y últimas sesiones), **Teclas** (dominio de cada tecla; toca una para ver sus datos) y **Recorrido** (todas las lecciones de `Aprendizaje` o `Práctica`, por etapas). |
-| **Configuración** | Cinco grupos: **General** (instalar la app, versión y actualizaciones), **Práctica** (meta diaria, ayuda visual, líneas visibles y sonido), **Apariencia** (tema y tamaño del texto), **Teclado** (distribuciones y edición de teclas) y **Privacidad y datos** (bloqueo, frase, respaldo, almacenamiento permanente, registro de actividad y borrado). |
+| **Progreso** | Tres pestañas: **Resumen** (qué continuar, minutos por día, meta de hoy, tendencia de precisión y PPM de 14 días, 3 meses o 1 año, teclas que fallas o en las que tardas más y últimas sesiones), **Teclas** (dominio de cada tecla y resumen por dedo y mano; toca una tecla para ver sus datos) y **Recorrido** (niveles terminados y todas las lecciones de `Aprendizaje` o `Práctica`, por etapas). |
+| **Configuración** | Cinco grupos: **General** (instalar la app, versión y actualizaciones), **Práctica** (meta diaria, ayuda visual, líneas visibles y sonido), **Apariencia** (tema y tamaño del texto), **Teclado** (distribuciones, asignación de las teclas que faltan y edición de teclas) y **Privacidad y datos** (bloqueo, frase, respaldo, almacenamiento permanente, registro de actividad y borrado). |
 
 ---
 
@@ -265,6 +270,7 @@ Puedes gestionar múltiples disposiciones de teclado:
 - **Crear** una nueva disposición basada en la disposición KA360 por defecto
 - **Duplicar** una disposición existente para modificarla
 - **Editar teclas** en su propia pantalla, con el teclado completo a la vista: carácter, valor con Mayús y con AltGr, o una tecla especial
+- **Asignar teclas que faltan:** la aplicación te pide los signos que aún no tienen tecla, como `¿ ? ¡`; los escribes y señalas su tecla en el dibujo
 - **Seleccionar** la disposición activa para la práctica
 - **Importar/Exportar** disposiciones en formato JSON
 - **Restaurar** una disposición a sus valores KA360 por defecto
@@ -349,6 +355,7 @@ En Configuración > Privacidad y datos > Borrar datos…, con confirmación expl
 | El progreso se pierde al recargar | `LocalStorage` corrupto o lleno | Abre Configuración → importa un respaldo previo |
 | No se puede iniciar práctica | Lección bloqueada | Completa la lección anterior con los criterios mínimos |
 | El teclado visual no coincide | Disposición incorrecta | Ve a Configuración → Teclado → selecciona o importa la disposición correcta |
+| No puedes escribir un signo, como `¿` o `¡` | El signo no tiene tecla en tu disposición | Ve a Configuración → Teclado → **Asignar teclas que faltan** |
 | No se puede importar respaldo | Archivo inválido o manipulado | Solo usa respaldos exportados por esta misma aplicación |
 | La frase de contraseña no funciona | Frase incorrecta o datos corruptos | No hay recuperación posible. Debes borrar los datos locales desde las herramientas de desarrollo del navegador |
 | No se escuchan sonidos | Sonido deshabilitado o volumen bajo | Ve a Configuración → Práctica → Sonido, verifica que esté activado y usa la prueba de sonido |
