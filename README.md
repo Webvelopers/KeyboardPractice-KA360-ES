@@ -153,6 +153,7 @@ Cada intento termina en un solo mensaje, igual en `Aprendizaje` y en `Práctica`
 - **Cifras:** PPM, precisión, tiempo y mejor racha.
 - **Tecla más fallada:** cuál fue y qué tecla escribiste en su lugar.
 - **Qué sigue:** el botón lo dice (`Siguiente lección`, `Empezar refuerzo`, `Volver a la lección`).
+- **Confusiones:** cada tecla recuerda las dos teclas que más pulsas en su lugar. Los refuerzos, **Practicar estas teclas** y el calentamiento practican el par (`tr rtr rt trt`) también otro día, y cuando la tecla te sale bien la confusión se olvida.
 - **Reforzar:** si no superas una lección de `Aprendizaje`, o la app la pausa, y alguna letra falló claramente, aparece también `Reforzar D y R`. Abre en `Práctica` una lección corta para esas letras, sin nota, que termina con `Volver a la lección`. Es opcional: la lección y tu progreso no cambian. Con Tab pasas de un botón al otro.
 
 ### Pausa inteligente (Smart Stop)
@@ -184,7 +185,7 @@ La interfaz se organiza en cuatro secciones principales, accesibles desde la bar
 | ------- | ----------- |
 | **Aprendizaje** | Curso adaptativo con lecciones y evaluaciones. Muestra qué vas a escribir, las teclas de la lección, la meta y tu último intento. `Todas las lecciones` abre la lista completa. |
 | **Práctica** | Curso guiado con palabras reales que refuerza las letras con errores. En **Más prácticas** tienes números y símbolos, y puedes usar un texto propio. |
-| **Progreso** | Tres pestañas: **Resumen** (qué continuar, minutos por día, meta de hoy, tendencia de precisión y PPM de 14 días, 3 meses o 1 año, teclas que fallas o en las que tardas más y últimas sesiones; una tecla cuenta como débil con al menos 20 pulsaciones y menos del 93 % de precisión reciente), **Teclas** (dominio de cada tecla y resumen por dedo y mano; toca una tecla para ver sus datos) y **Recorrido** (niveles terminados y todas las lecciones de `Aprendizaje` o `Práctica`, por etapas). |
+| **Progreso** | Tres pestañas: **Resumen** (qué continuar, minutos por día, meta de hoy, tendencia de precisión y PPM de 14 días, 3 meses o 1 año, teclas que fallas o en las que tardas más y últimas sesiones; una tecla cuenta como débil con al menos 20 pulsaciones y menos del 93 % de precisión reciente), **Teclas** (dominio de cada tecla y resumen por dedo y mano; toca una tecla para ver sus datos y, si la confundes a menudo, `Se confunde con: T`) y **Recorrido** (niveles terminados y todas las lecciones de `Aprendizaje` o `Práctica`, por etapas). |
 | **Configuración** | Cinco grupos: **General** (instalar la app, versión y actualizaciones), **Práctica** (meta diaria, ayuda visual, líneas visibles y sonido), **Apariencia** (tema y tamaño del texto), **Teclado** (distribuciones, asignación de las teclas que faltan y edición de teclas) y **Privacidad y datos** (bloqueo, frase, respaldo, almacenamiento permanente, registro de actividad y borrado). |
 
 ---
