@@ -22,11 +22,11 @@
  * at build time; keep them adjacent and in this form.
  */
 
-const CACHE = "keyboardpractice-f2874827107f";
+const CACHE = "keyboardpractice-c73fd502789f";
 const ASSETS = [
   "index.html",
-  "app.DKEhY7lN.js",
-  "app.b7uI_m2G.css",
+  "app.DvONVy7o.js",
+  "app.COsBHxJn.css",
   "critical.css",
   "favicon.svg",
   "theme-preboot.js",
