@@ -18,8 +18,8 @@
     <title>KeyboardPractice | Español</title>
     <script src="./theme-preboot.js"></script>
     <link rel="stylesheet" href="./critical.css" />
-    <script type="module" crossorigin src="./app.DC29WZYG.js"></script>
-    <link rel="stylesheet" crossorigin href="./app.DN1rkON3.css">
+    <script type="module" crossorigin src="./app.DqXacS2R.js"></script>
+    <link rel="stylesheet" crossorigin href="./app.CVsTWuFy.css">
   </head>
 <body class="min-h-screen bg-canvas text-label transition-colors">
     <!-- Touch devices in portrait see only this screen (ADR-028, landscape-first); critical.css shows it. -->
@@ -110,9 +110,16 @@
         </header>
 
         <main id="main-content" class="app-main" tabindex="-1" data-active-section="practice">
+          <!-- One header for every section (ADR-048): large title, optional summary and its control, on one row. -->
           <div class="app-title-row">
             <h1 id="app-section-title" class="app-large-title">Aprendizaje</h1>
+            <p id="stats-summary" class="app-title-summary" data-title-section="progress"></p>
             <button id="course-steps-button" class="app-title-action" type="button" aria-haspopup="dialog">Todas las lecciones</button>
+            <div id="progress-tabs" class="segmented-control app-title-control" role="tablist" aria-label="Vistas del progreso" data-title-section="progress">
+              <button id="progress-tab-summary" class="segmented-option" type="button" role="tab" aria-selected="true" aria-controls="progress-summary">Resumen</button>
+              <button id="progress-tab-keys" class="segmented-option" type="button" role="tab" aria-selected="false" aria-controls="progress-keys" tabindex="-1">Teclas</button>
+              <button id="progress-tab-route" class="segmented-option" type="button" role="tab" aria-selected="false" aria-controls="progress-route" tabindex="-1">Recorrido</button>
+            </div>
           </div>
           <p id="storage-warning" class="storage-warning-banner hidden" role="status"></p>
           <p id="app-section-announcer" class="sr-only" aria-live="polite"></p>
@@ -308,18 +315,9 @@
         </section>
 
         <section id="stats-panel" class="stats-panel app-panel" aria-labelledby="stats-title" data-app-section="progress" hidden>
-          <div class="stats-panel-header section-panel-header">
-            <div class="progress-headline">
-              <h2 id="stats-title" class="sr-only">Tu progreso</h2>
-              <p id="stats-summary" class="section-panel-summary"></p>
-              <div id="progress-backup" class="progress-backup" hidden></div>
-            </div>
-            <div id="progress-tabs" class="progress-tabs" role="tablist" aria-label="Vistas del progreso">
-              <button id="progress-tab-summary" class="progress-tab" type="button" role="tab" aria-selected="true" aria-controls="progress-summary">Resumen</button>
-              <button id="progress-tab-keys" class="progress-tab" type="button" role="tab" aria-selected="false" aria-controls="progress-keys" tabindex="-1">Teclas</button>
-              <button id="progress-tab-route" class="progress-tab" type="button" role="tab" aria-selected="false" aria-controls="progress-route" tabindex="-1">Recorrido</button>
-            </div>
-          </div>
+          <h2 id="stats-title" class="sr-only">Tu progreso</h2>
+          <!-- The summary and the tabs live in the header row (ADR-048); the backup notice is the first line of the panel. -->
+          <div id="progress-backup" class="progress-backup" hidden></div>
 
           <!-- Filled by features/stats/stats-view.js. -->
           <div id="progress-summary" class="progress-tabpanel" role="tabpanel" aria-labelledby="progress-tab-summary"></div>
