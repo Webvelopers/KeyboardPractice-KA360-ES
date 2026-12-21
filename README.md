@@ -94,18 +94,20 @@ La sección **Práctica** enseña las teclas escribiendo palabras reales en espa
 2. **23 pasos:** cada uno agrega de una a tres letras, desde la fila base hasta las filas superior e inferior, acentos, mayúsculas y signos. Solo usa palabras con letras ya enseñadas, y frases reales en los pasos de los signos. Si tu distribución escribe `¿ ? ¡ !`, hay dos pasos más; asigna sus teclas en Configuración > Teclado.
 3. **Pausa con refuerzo:** si una letra falla tres veces, la práctica se detiene al terminar la línea y genera una lección corta para esa letra. También la genera al final de la práctica si alguna letra quedó débil.
 4. **Repetición:** después del refuerzo vuelve el mismo paso con palabras nuevas. El paso siguiente se abre cuando ya no hay letras débiles y la precisión es de al menos 92 %, sin velocidad mínima.
-5. **Práctica continua:** el último paso usa frases reales, con más de las letras que más fallas. Eliges 1, 3 o 5 minutos; al cumplirse el tiempo, termina con la línea que estás escribiendo.
+5. **Práctica continua:** el último paso usa frases reales. Eliges 1, 3 o 5 minutos; al cumplirse el tiempo, termina con la línea que estás escribiendo.
 
 `Más prácticas` reúne lo que está fuera del curso:
 
 - **Números y símbolos:** nueve temas con uso real (cifras, fechas, horas, precios, paréntesis, correos y otros signos). Cada intento trae un texto nuevo, con lo que tu teclado puede escribir.
 - **Escribir mi texto:** te deja pegar un texto propio de hasta 2000 caracteres y practicar con él, sin nota mínima. El texto no se guarda: solo quedan tus resultados.
 
+Cada paso trae además más palabras con las letras que más fallas y que ya puede escribir, las mismas de **Teclas por reforzar**: tres de cada diez palabras, cuatro si la letra baja del 90 % de precisión y cinco si baja del 85 %. Las letras del paso conservan al menos la mitad, y al empezar se indica, por ejemplo, `Con más D y R, las teclas que más fallas.`
+
 El progreso de `Práctica` es independiente del curso adaptativo de `Aprendizaje`.
 
 ### Calentamiento del día
 
-Antes de la primera práctica del día, `Aprendizaje` y `Práctica` te ofrecen **Calentar 1 minuto** con un máximo de cuatro teclas: las que han empeorado y las que llevas más tiempo sin usar, también números y signos. Es opcional, no tiene nota y no cambia tu curso.
+Antes de la primera práctica del día, `Aprendizaje` y `Práctica` te ofrecen **Calentar 1 minuto** con un máximo de cuatro teclas: primero las que más fallas, después las que han empeorado y las que llevas más tiempo sin usar, también números y signos. Es opcional, no tiene nota y no cambia tu curso.
 
 ### Práctica de mecanografía
 
@@ -181,7 +183,7 @@ La interfaz se organiza en cuatro secciones principales, accesibles desde la bar
 | ------- | ----------- |
 | **Aprendizaje** | Curso adaptativo con lecciones y evaluaciones. Muestra qué vas a escribir, las teclas de la lección, la meta y tu último intento. `Todas las lecciones` abre la lista completa. |
 | **Práctica** | Curso guiado con palabras reales que refuerza las letras con errores. En **Más prácticas** tienes números y símbolos, y puedes usar un texto propio. |
-| **Progreso** | Tres pestañas: **Resumen** (qué continuar, minutos por día, meta de hoy, tendencia de precisión y PPM de 14 días, 3 meses o 1 año, teclas que fallas o en las que tardas más y últimas sesiones), **Teclas** (dominio de cada tecla y resumen por dedo y mano; toca una tecla para ver sus datos) y **Recorrido** (niveles terminados y todas las lecciones de `Aprendizaje` o `Práctica`, por etapas). |
+| **Progreso** | Tres pestañas: **Resumen** (qué continuar, minutos por día, meta de hoy, tendencia de precisión y PPM de 14 días, 3 meses o 1 año, teclas que fallas o en las que tardas más y últimas sesiones; una tecla cuenta como débil con al menos 20 pulsaciones y menos del 93 % de precisión reciente), **Teclas** (dominio de cada tecla y resumen por dedo y mano; toca una tecla para ver sus datos) y **Recorrido** (niveles terminados y todas las lecciones de `Aprendizaje` o `Práctica`, por etapas). |
 | **Configuración** | Cinco grupos: **General** (instalar la app, versión y actualizaciones), **Práctica** (meta diaria, ayuda visual, líneas visibles y sonido), **Apariencia** (tema y tamaño del texto), **Teclado** (distribuciones, asignación de las teclas que faltan y edición de teclas) y **Privacidad y datos** (bloqueo, frase, respaldo, almacenamiento permanente, registro de actividad y borrado). |
 
 ---
