@@ -153,6 +153,7 @@ Cada intento termina en un solo mensaje, igual en `Aprendizaje` y en `Práctica`
 - **Cifras:** PPM, precisión, tiempo y mejor racha.
 - **Tecla más fallada:** cuál fue y qué tecla escribiste en su lugar.
 - **Qué sigue:** el botón lo dice (`Siguiente lección`, `Empezar refuerzo`, `Volver a la lección`).
+- **Reforzar:** si no superas una lección de `Aprendizaje`, o la app la pausa, y alguna letra falló claramente, aparece también `Reforzar D y R`. Abre en `Práctica` una lección corta para esas letras, sin nota, que termina con `Volver a la lección`. Es opcional: la lección y tu progreso no cambian. Con Tab pasas de un botón al otro.
 
 ### Pausa inteligente (Smart Stop)
 
